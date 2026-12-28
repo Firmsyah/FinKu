@@ -4,6 +4,12 @@ Aplikasi pencatat keuangan pribadi untuk Android: pemasukan, pengeluaran, wallet
 
 **Versi saat ini: 1.0.6** · Dibuat oleh **Makoto Dev** dengan bantuan Muse (asisten AI dari Meta)
 
+## Download
+
+**[⬇ Download FinKu 1.0.6 (APK, 76 KB)](https://github.com/Firmsyah/FinKu/releases/download/v1.0.6/FinKu-1.0.6.apk)**
+
+Pas install mungkin muncul peringatan aplikasi dari sumber tidak dikenal / Play Protect — itu normal buat APK di luar Play Store, tinggal izinkan install dari aplikasi pengirimnya (WhatsApp/File Manager).
+
 ## Fitur
 
 - **Beranda** — saldo saat ini, ringkasan pemasukan/pengeluaran, dan transaksi terbaru dengan filter
@@ -26,6 +32,17 @@ Project ini dibuka dengan Android Studio:
 3. Colok HP dengan USB debugging aktif lalu klik **Run**, atau pilih **Build > Build App Bundle(s) / APK(s) > Build APK(s)** untuk membuat file APK.
 
 Aplikasinya dibangun dengan HTML, CSS, dan JavaScript yang dibungkus WebView Android (Java).
+
+## Tanya jawab
+
+**Aplikasinya pakai plugin atau library pihak ketiga nggak?**
+Nggak. FinKu dibuat pakai HTML, CSS, dan JavaScript murni (vanilla, tanpa framework), dibungkus WebView bawaan Android dengan Java, dan di-build pakai Android Studio. Makanya ukuran APK-nya cuma 76 KB. Satu-satunya "plugin" di project-nya adalah Android Gradle Plugin, itu alat buat nge-build, bukan bagian dari aplikasinya.
+
+**Data saya dikirim ke server nggak?**
+Nggak. Semua data tersimpan lokal di HP masing-masing, tanpa akun dan tanpa server. Buat pindah HP, pakai ekspor/impor JSON di Pengaturan.
+
+**Kenapa pas install ada peringatan?**
+Karena APK-nya dibagikan di luar Play Store. Itu peringatan standar Android buat aplikasi dari sumber tidak dikenal, bukan tanda aplikasinya berbahaya.
 
 ---
 
