@@ -1,0 +1,19 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# File hasil build (APK dibagikan lewat Releases, bukan di repo)
+*.apk
+*.aab
+output-metadata.json
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
